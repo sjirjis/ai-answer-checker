@@ -1,0 +1,14 @@
+{
+  "name": "ai-answer-checker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/unit.mjs && node tests/e2e.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0",
+    "wrangler": "^4.0.0"
+  }
+}

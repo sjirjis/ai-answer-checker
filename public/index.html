@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI answer checker (demo): Tinwheel Bike Repair</title>
+<meta name="description" content="Check what an AI assistant tells customers: score sample answers, settle disagreements and download the results.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232f4b66'/><path d='M8 17l5 5 11-12' fill='none' stroke='white' stroke-width='3'/></svg>">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="tour.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="demobar">
+  <span>Demo site. The business is made up.</span>
+  <a class="tourlink" href="tour.mp4">&#9654; Watch the tour (2:08)</a>
+  <span class="links"><a id="homeLink" href="https://stevenjirjisportfolio-d30rdy6d3p.live-website.com/">&larr; Portfolio</a><a id="upworkLink" href="https://www.upwork.com/freelancers/~01fefd062f114e8558" target="_blank" rel="noopener">Message me on Upwork</a></span>
+</div>
+<section class="tourband" aria-labelledby="tourTitle" style="--t-ink:#222b36;--t-accent:#2f4b66">
+  <div class="tourwrap">
+    <a class="tourplay" href="tour.mp4" aria-label="Watch the video, 2:08"><img src="tour.jpg" alt="" width="1280" height="720"><span class="tourbtn"><span aria-hidden="true">&#9654;</span> Watch the video <small>2:08</small></span></a>
+    <div class="tourtext">
+      <h2 id="tourTitle">What this could do for a business</h2>
+      <ul><li>Find the wrong answers first</li><li>Know what to fix</li><li>One standard for the whole team</li></ul>
+    </div>
+  </div>
+</section>
+<main id="main" tabindex="-1">
+  <header class="top">
+    <h1>Is your AI assistant getting it right?</h1>
+    <button id="reset" class="link" type="button">Start over</button>
+  </header>
+  <p class="honest"><span>Sample answers, written in advance</span><span>Sample reviewers</span></p>
+  <noscript><p>This demo needs JavaScript.</p></noscript>
+
+  <section id="start" hidden>
+    <p>A simple way to find out: read what it told customers, mark each answer against the shop’s own facts, and see where people disagree.</p>
+    <h2>Pick an assistant to check</h2>
+    <button id="pick" class="assistant" type="button">
+      <strong>Tinwheel Bike Repair</strong>
+      <span>Website chat helper. 12 customer questions. A made-up shop.</span>
+      <em>Check its answers &rarr;</em>
+    </button>
+    <p class="quiet">Your marks stay in this browser.</p>
+  </section>
+
+  <div id="work" hidden>
+    <nav class="tabs" aria-label="Steps">
+      <button type="button" data-view="score">Score</button>
+      <button type="button" data-view="decide">Needs a decision <span id="openCount" class="count"></span></button>
+      <button type="button" data-view="results">Results</button>
+    </nav>
+    <p id="status" class="sr" role="status"></p>
+    <section id="score" aria-label="Score"></section>
+    <section id="decide" aria-label="Needs a decision" hidden></section>
+    <section id="results" aria-label="Results" hidden></section>
+  </div>
+
+  <details id="behind" class="behind">
+    <summary>Behind the scenes</summary>
+    <p class="quiet">Each step this page takes, with its time. It all happens in your browser.</p>
+    <ol id="log"></ol>
+  </details>
+  <details class="behind">
+    <summary>How it works</summary>
+    <p><strong>Real:</strong> your scoring, the comparison, your decisions and the spreadsheet download.</p>
+    <p><strong>Simulated:</strong> the assistant. No AI runs here and no AI service is called; the answers were written in advance. Reviewer A and Reviewer B are made up, not real people.</p>
+    <p><strong>For your business:</strong> the same steps work on real questions your assistant was asked, checked against your real prices and policies, by you or your staff.</p>
+    <p><strong>Your marks:</strong> saved only in this browser. “Start over” erases them.</p>
+  </details>
+</main>
+<footer><p>Tinwheel Bike Repair is made up. Nothing here reaches a real customer.</p></footer>
+<script type="module" src="app.js"></script>
+<script type="module" src="tour.js"></script>
+</body>
+</html>
